@@ -35,3 +35,5 @@ def is_valid_usda_zone(zone: str) -> bool:
 ## License
 
 MIT — reference notes for homeowners and web builders.
+
+- [Borderline ZIP Codes & Microclimate Adjustments](https://fenglq02.github.io/usda-planting-zone-yard-notes/borderline-zip-codes-microclimates.html) — Field checklist for elevation, urban heat islands, water proximity, and container zones.
